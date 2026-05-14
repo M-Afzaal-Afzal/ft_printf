@@ -6,7 +6,7 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:15:26 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 18:20:52 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/14 19:24:57 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,10 @@
 # define FT_PRINTF_H
 
 # include "unistd.h"
+# include "stdarg.h"
 
-void	ft_putchar(char c);
-void	ft_putstr(char *s);
+int	ft_putchar(char c);
+int	ft_putstr(char *s);
+int	ft_printf(const char *format, ...);
 
 #endif // !FT_PRINTF_H

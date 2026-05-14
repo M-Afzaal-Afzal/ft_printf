@@ -6,11 +6,12 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:02:22 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 18:21:07 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/14 19:18:28 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_putchar(char c)
+int	ft_putchar(char c)
 {
 	write(1, &c, 1);
+	return (1);
 }

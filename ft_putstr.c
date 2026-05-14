@@ -6,19 +6,23 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:02:28 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 18:20:35 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/14 19:24:17 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-void	ft_putstr(char *s)
+int	ft_putstr(char *s)
 {
+	int	i;
+
+	i = 0;
 	if (!s)
-		return ;
-	while (*s)
+		s = "(null)";
+	while (s[i])
 	{
-		ft_putchar(*s);
-		s++;
+		ft_putchar(s[i]);
+		i++;
 	}
+	return (i);
 }
