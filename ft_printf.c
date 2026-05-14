@@ -6,9 +6,11 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:43:46 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 19:07:27 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/14 19:27:05 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "ft_printf.h"
 
 int	ft_printf(const char *format, ...)
 {
