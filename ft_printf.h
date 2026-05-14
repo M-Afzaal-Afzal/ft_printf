@@ -6,7 +6,7 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:15:26 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 19:24:57 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/14 20:11:12 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,5 +19,6 @@
 int	ft_putchar(char c);
 int	ft_putstr(char *s);
 int	ft_printf(const char *format, ...);
+int	ft_handle_format(char specifier, va_list args);
 
 #endif // !FT_PRINTF_H
