@@ -6,11 +6,13 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:02:28 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 18:12:15 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/14 18:20:35 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_putstr_fd(char *s)
+#include "ft_printf.h"
+
+void	ft_putstr(char *s)
 {
 	if (!s)
 		return ;
