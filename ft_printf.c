@@ -6,7 +6,7 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:43:46 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/15 16:27:15 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/15 16:47:01 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,17 +19,15 @@ int	ft_handle_format(char specifier, va_list args)
 
 	count = 0;
 	if (specifier == 'c')
-	{
 		return (ft_putchar(va_arg(args, int)));
-	}
 	else if (specifier == 's')
-	{
 		return (ft_putstr(va_arg(args, char *)));
-	}
+	else if (specifier == 'd' || specifier == 'i')
+		return (ft_putnbr(va_arg(args, int)));
+	else if (specifier == 'u')
+		return (ft_putunbr(va_arg(args, unsigned int)));
 	else if (specifier == '%')
-	{
 		return (ft_putchar('%'));
-	}
 	else
 	{
 		ft_putchar('%');
@@ -68,7 +66,7 @@ int	ft_printf(const char *format, ...)
 
 // int main(void)
 // {
-// 	int x = ft_printf("%s", "This is cool\n");
+// 	int x = ft_printf("%u", 555515);
 // 	printf("%d", x);
 // 	return (0);
 // }
