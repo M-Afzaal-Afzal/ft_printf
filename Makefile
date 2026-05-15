@@ -5,7 +5,9 @@ CFLANGS = -Wall -Wextra -Werror
 
 SRC = 	ft_putchar.c	\
 		ft_putstr.c		\
-		ft_printf.c
+		ft_printf.c		\
+		ft_putnbr.c		\
+		ft_putunbr.c
 
 
 OBJ = $(SRC:.c=.o)

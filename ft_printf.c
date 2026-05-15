@@ -6,10 +6,11 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:43:46 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/14 20:12:04 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/15 16:27:15 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "stdio.h"
 #include "ft_printf.h"
 
 int	ft_handle_format(char specifier, va_list args)
@@ -64,3 +65,10 @@ int	ft_printf(const char *format, ...)
 	va_end(args);
 	return (count);
 }
+
+// int main(void)
+// {
+// 	int x = ft_printf("%s", "This is cool\n");
+// 	printf("%d", x);
+// 	return (0);
+// }
