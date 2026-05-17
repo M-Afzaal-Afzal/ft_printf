@@ -7,7 +7,9 @@ SRC = 	ft_putchar.c	\
 		ft_putstr.c		\
 		ft_printf.c		\
 		ft_putnbr.c		\
-		ft_putunbr.c
+		ft_putunbr.c	\
+		ft_putptr.c		\
+		ft_putnbr_base.c
 
 
 OBJ = $(SRC:.c=.o)
