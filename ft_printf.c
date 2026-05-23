@@ -6,11 +6,11 @@
 /*   By: muafzal <muafzal@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/14 18:43:46 by muafzal           #+#    #+#             */
-/*   Updated: 2026/05/17 15:12:40 by muafzal          ###   ########.fr       */
+/*   Updated: 2026/05/23 16:20:09 by muafzal          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "stdio.h"
+// #include "stdio.h"
 #include "ft_printf.h"
 
 int	ft_handle_format(char specifier, va_list args)
